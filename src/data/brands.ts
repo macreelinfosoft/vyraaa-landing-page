@@ -323,6 +323,7 @@ export const ORG_INFO = {
   name: 'VYRAAA',
   legalName: 'VYRAA ORG',
   domain: 'vyraa.org',
+  logo: '/images/logov.png',
   tagline: 'A Curated House of Lifestyle, Fragrance, Tech & Culinary Brands',
   twitterUrl: 'https://x.com/vyraaa_official?s=11',
   primaryEmail: 'vyraaa.support@gmail.com',
