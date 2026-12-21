@@ -139,61 +139,26 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
             height: 'var(--header-height)',
           }}
         >
-          {/* Architectural Crest + Wordmark */}
+          {/* Official VYRAAA Logo */}
           <a
             href="/"
             onClick={(e) => handleLinkClick(e, '/')}
             style={{
               display: 'inline-flex',
               alignItems: 'center',
-              gap: 'var(--space-sm)',
             }}
-            aria-label="VYRAA Home"
+            aria-label="VYRAAA Home"
           >
-
-            <span
-              aria-hidden="true"
+            <img
+              src={ORG_INFO.logo}
+              alt={ORG_INFO.name}
               style={{
-                width: '34px',
-                height: '34px',
-                borderRadius: 'var(--radius-sm)',
-                backgroundColor: 'var(--color-surface-dark)',
-                color: 'var(--color-gold-light)',
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                fontFamily: 'var(--font-serif)',
-                fontSize: '1.05rem',
-                fontStyle: 'italic',
-                border: '1px solid var(--color-border-subtle)',
+                height: '48px',
+                width: 'auto',
+                objectFit: 'contain',
+                display: 'block',
               }}
-            >
-              V
-            </span>
-            <span style={{ display: 'inline-flex', alignItems: 'baseline', gap: '5px' }}>
-              <span
-                style={{
-                  fontFamily: 'var(--font-serif)',
-                  fontSize: 'var(--text-xl)',
-                  fontWeight: 'var(--weight-medium)',
-                  letterSpacing: 'var(--tracking-wider)',
-                  color: 'var(--color-text-heading)',
-                }}
-              >
-                VYRAA
-              </span>
-              <span
-                style={{
-                  fontSize: 'var(--text-xxs)',
-                  fontWeight: 'var(--weight-semibold)',
-                  letterSpacing: 'var(--tracking-widest)',
-                  textTransform: 'uppercase',
-                  color: 'var(--color-gold-deep)',
-                }}
-              >
-                .org
-              </span>
-            </span>
+            />
           </a>
 
           {/* Desktop Pill-Framed Nav */}

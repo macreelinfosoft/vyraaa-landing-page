@@ -40,29 +40,30 @@ export function Footer({ onNavigate }: FooterProps) {
           }}
         >
           <div>
-            <div style={{ display: 'inline-flex', alignItems: 'baseline', gap: '5px', marginBottom: 'var(--space-sm)' }}>
-              <span
+            <a
+              href="/"
+              onClick={(e) => handleNav(e, '/')}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                backgroundColor: 'var(--color-bg)',
+                padding: '4px 14px',
+                borderRadius: 'var(--radius-sm)',
+                marginBottom: 'var(--space-md)',
+              }}
+              aria-label="VYRAAA Home"
+            >
+              <img
+                src={ORG_INFO.logo}
+                alt={ORG_INFO.name}
                 style={{
-                  fontFamily: 'var(--font-serif)',
-                  fontSize: 'var(--text-xl)',
-                  letterSpacing: 'var(--tracking-widest)',
-                  color: 'var(--color-text-on-dark)',
+                  height: '46px',
+                  width: 'auto',
+                  objectFit: 'contain',
+                  display: 'block',
                 }}
-              >
-                VYRAA
-              </span>
-              <span
-                style={{
-                  fontSize: 'var(--text-xxs)',
-                  fontWeight: 'var(--weight-semibold)',
-                  letterSpacing: 'var(--tracking-widest)',
-                  textTransform: 'uppercase',
-                  color: 'var(--color-gold)',
-                }}
-              >
-                .org
-              </span>
-            </div>
+              />
+            </a>
             <p
               style={{
                 fontSize: 'var(--text-sm)',
