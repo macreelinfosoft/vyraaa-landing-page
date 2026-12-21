@@ -67,7 +67,7 @@ export const BRANDS: BrandInfo[] = [
     overlayGradient: THEME.colors.brands.uvelsa.overlay,
     ctaTextColor: THEME.colors.brands.uvelsa.ctaText,
     badgeBg: THEME.colors.brands.uvelsa.badgeBg,
-    heroImage: 'https://uvelsa.com/api/uploads/1796799022912-598852135.jpeg',
+    heroImage: '/images/brands/uvelsa/artificial-necklace.jpeg',
     shortDescription:
       'Curated fashion silhouettes, statement & everyday jewellery, and signature EDP fragrances crafted for quiet elegance.',
     detailedDescription:
@@ -80,25 +80,25 @@ export const BRANDS: BrandInfo[] = [
         name: 'Artificial Necklace',
         category: 'Jewellery',
         note: 'Polished, jewellery-inspired statement piece for casual outings and festive occasions.',
-        image: 'https://uvelsa.com/api/uploads/1796799022912-598852135.jpeg',
+        image: '/images/brands/uvelsa/artificial-necklace.jpeg',
       },
       {
         name: 'Elite Moon Perfume',
         category: 'Perfume · EDP',
         note: 'Signature Eau de Parfum crafted for lasting poise and evening presence.',
-        image: 'https://uvelsa.com/api/uploads/1796799464336-766576835.png',
+        image: '/images/brands/uvelsa/elite-moon-perfume.png',
       },
       {
         name: 'London Morning Dew',
         category: 'Perfume · EDP',
         note: 'Fresh perfumed cologne spray with crisp, uplifting floral-citrus notes.',
-        image: 'https://uvelsa.com/api/uploads/1796642412656-534972773.png',
+        image: '/images/brands/uvelsa/london-morning-dew.png',
       },
       {
         name: 'Uvelsa Body Lotion & Grooming',
         category: 'Skincare & Accessories',
         note: 'Nourishing daily body care alongside lifestyle grooming essentials like hair dryers.',
-        image: 'https://uvelsa.com/api/uploads/1796799082402-315840656.jpeg',
+        image: '/images/brands/uvelsa/body-lotion.jpeg',
       },
     ],
     story: {
@@ -132,7 +132,7 @@ export const BRANDS: BrandInfo[] = [
     overlayGradient: THEME.colors.brands.vyraaa.overlay,
     ctaTextColor: THEME.colors.brands.vyraaa.ctaText,
     badgeBg: THEME.colors.brands.vyraaa.badgeBg,
-    heroImage: 'https://vyraaa.com/api/uploads/1796888910237-253737781.png',
+    heroImage: '/images/brands/vyraaa/luxe-drive.png',
     shortDescription:
       'Sophisticated signature perfumes, luxury car fragrances, and ambient home scents engineered for lasting presence everywhere you go.',
     detailedDescription:
@@ -145,25 +145,25 @@ export const BRANDS: BrandInfo[] = [
         name: 'VYRAAA Luxe Drive',
         category: 'Car Fragrance',
         note: 'Rich, long-lasting cabin aroma tailored for executive commutes and highway drives.',
-        image: 'https://vyraaa.com/api/uploads/1796888910237-253737781.png',
+        image: '/images/brands/vyraaa/luxe-drive.png',
       },
       {
         name: 'VYRAAA Voyage',
         category: 'Fragrance',
         note: 'Adventurous, crisp fragrance profile built for all-day freshness on the move.',
-        image: 'https://vyraaa.com/api/uploads/1796888866590-301252486.png',
+        image: '/images/brands/vyraaa/voyage.png',
       },
       {
         name: 'VYRAAA Urban Aura',
         category: 'Fragrance',
         note: 'Contemporary city-inspired scent with balanced woody and aromatic undertones.',
-        image: 'https://vyraaa.com/api/uploads/1796888895351-792940351.png',
+        image: '/images/brands/vyraaa/urban-aura.png',
       },
       {
         name: 'VYRAAA Road Mist & Drive Essence',
         category: 'Car Fragrance',
         note: 'Clean, refreshing automotive mists designed to keep every journey inviting.',
-        image: 'https://vyraaa.com/api/uploads/1796888925843-733125352.png',
+        image: '/images/brands/vyraaa/road-mist.png',
       },
     ],
     story: {
@@ -197,7 +197,7 @@ export const BRANDS: BrandInfo[] = [
     overlayGradient: THEME.colors.brands.worio.overlay,
     ctaTextColor: THEME.colors.brands.worio.ctaText,
     badgeBg: THEME.colors.brands.worio.badgeBg,
-    heroImage: 'https://worio.in/api/uploads/1796909850777-603560133.jpeg',
+    heroImage: '/images/brands/worio/earbuds.jpeg',
     shortDescription:
       'Dependable consumer electronics, wireless earbuds, fast-charging cables, neckbands, smartwatches, and Bluetooth speakers for modern living.',
     detailedDescription:
@@ -218,25 +218,25 @@ export const BRANDS: BrandInfo[] = [
         name: 'Wireless Earbuds Collection',
         category: 'Earbuds',
         note: 'Compact true-wireless earbuds including Boat Earbuds for clear calls and bass-rich audio.',
-        image: 'https://worio.in/api/uploads/1796909850777-603560133.jpeg',
+        image: '/images/brands/worio/earbuds.jpeg',
       },
       {
         name: 'High-Speed Charging Cables',
         category: 'Cables',
         note: 'Durable data and charging cables built for reliable everyday power delivery.',
-        image: 'https://worio.in/api/uploads/1796909860572-526096247.jpeg',
+        image: '/images/brands/worio/cables.jpeg',
       },
       {
         name: 'Smart Watches & Wearables',
         category: 'Smart Watches',
         note: 'Connected wristwear featuring fitness tracking and crisp displays.',
-        image: 'https://worio.in/api/uploads/1796909948773-215694120.jpeg',
+        image: '/images/brands/worio/smartwatch.jpeg',
       },
       {
         name: 'Headphones, Neckbands & Speakers',
         category: 'Audio & Accessories',
         note: 'Over-ear headphones, Boat NeckBands, and Zebronics Bluetooth speakers.',
-        image: 'https://worio.in/api/uploads/1796909875557-55807480.jpeg',
+        image: '/images/brands/worio/headphones.jpeg',
       },
     ],
     story: {
@@ -270,7 +270,7 @@ export const BRANDS: BrandInfo[] = [
     overlayGradient: THEME.colors.brands.wilsora.overlay,
     ctaTextColor: THEME.colors.brands.wilsora.ctaText,
     badgeBg: THEME.colors.brands.wilsora.badgeBg,
-    heroImage: 'https://wilsora.com/api/uploads/1796994551949-680582474.jpeg',
+    heroImage: '/images/brands/wilsora/ceramic-platter.jpeg',
     shortDescription:
       'Premium cookware, ceramic serving dishes, borosilicate glassware, precision knives & cutlery, and everyday culinary essentials.',
     detailedDescription:
@@ -283,25 +283,25 @@ export const BRANDS: BrandInfo[] = [
         name: 'Ceramic Serving Platter Set',
         category: 'Bakeware & Serveware',
         note: '4 leaf-shaped ceramic dishes paired with a sturdy wooden tray for sweets and snacks.',
-        image: 'https://wilsora.com/api/uploads/1796994551949-680582474.jpeg',
+        image: '/images/brands/wilsora/ceramic-platter.jpeg',
       },
       {
         name: 'Deluxe 3mm Induction Casserole Set',
         category: 'Cookware',
         note: '3-piece (2.5L, 3.5L, 4.5L) induction-bottom non-stick cookware for low-oil cooking.',
-        image: 'https://wilsora.com/api/uploads/1796994762769-884144687.jpeg',
+        image: '/images/brands/wilsora/induction-casserole.jpeg',
       },
       {
         name: 'Zeno Borosilicate Glass Cookware & Jug',
         category: 'Glassware',
         note: 'Heat-resistant 1.45L glass saucepan and 1.1L AGARO elegant beverage carafe with lid.',
-        image: 'https://wilsora.com/api/uploads/1796995039171-36783058.jpeg',
+        image: '/images/brands/wilsora/borosilicate-cookware.jpeg',
       },
       {
         name: 'Stainless Steel Saucepan, Kadahi & Tope',
         category: 'Cookware & Cutlery',
         note: 'Heavy-gauge 1.5L induction saucepans, 5-piece steel tope sets, and spice jar organizers.',
-        image: 'https://wilsora.com/api/uploads/1796995378450-118927979.jpeg',
+        image: '/images/brands/wilsora/steel-saucepan.jpeg',
       },
     ],
     story: {
