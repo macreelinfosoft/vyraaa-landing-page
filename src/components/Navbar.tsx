@@ -150,6 +150,7 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
             }}
             aria-label="VYRAA Home"
           >
+
             <span
               aria-hidden="true"
               style={{
